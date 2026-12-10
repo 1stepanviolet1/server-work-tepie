@@ -4,7 +4,7 @@ from flask import Flask, abort, send_from_directory
 
 
 app = Flask(__name__, static_folder=None)
-REPOSITORIES = Path(__file__).resolve().parent.parent
+REPOSITORIES = Path(__file__).resolve().parent.parent / "web"
 LABS = {
     "lab1": REPOSITORIES / "web-lab1" / "web",
     "lab2": REPOSITORIES / "lab2" / "web",
