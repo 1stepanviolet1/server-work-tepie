@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторные работы</title>
+</head>
+<body>
+    <h1>Лабораторные работы</h1>
+    {% if labs %}
+    <ul>
+        {% for lab in labs %}
+        <li><a href="{{ url_for('lab_file', lab=lab) }}">Лабораторная работа № {{ lab[3:] }}</a></li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>Пока нет доступных лабораторных работ.</p>
+    {% endif %}
+</body>
+</html>
